@@ -4,10 +4,7 @@
 	tmp: .space 1
 	nl: .asciiz "\n"
 	ha: .ascii "(a) "
-	hf: .byte -30, -128, -108, -30, -128, -109
-	.ascii "Student personal information"
-	.byte -30, -128, -108, -30, -128, -109
-	.asciiz "\n"
+	hf: .asciiz "--Student personal information--\n"
 	pb: .asciiz "(b) Name: "
 	fb: .asciiz "Name: "
 	pc: .asciiz "(c) ID: "
@@ -89,7 +86,7 @@ exit_size_loop:
 	li $v0, 15
 	move $a0, $s6
 	la $a1, hf
-	li $a2, 41
+	li $a2, 33
 	syscall
 
 name_loop:
